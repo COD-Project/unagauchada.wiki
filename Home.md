@@ -6,10 +6,10 @@ La wiki está separada en diferentes secciones, donde cada sección, cuenta con 
 
 El sistema, al igual que su documentación, está siendo desarrollado por la organización COD-Project.
 
-La documentación correspondiente al mismo se encuentra bajo la licencia CC BY, mientras que el sistema en cuestión, se encuentra bajo la licencia MIT.
+La documentación correspondiente al mismo se encuentra bajo la licencia CC BY-SA, mientras que el sistema en cuestión, se encuentra bajo la licencia MIT.
 
 
 Copyright (c) 2017 COD Project
 
-<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png" width="100">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/CC-BY-SA_icon.svg/2000px-CC-BY-SA_icon.svg.png" width="100">
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/License_icon-mit-88x31-2.svg/2000px-License_icon-mit-88x31-2.svg.png" width="100">
