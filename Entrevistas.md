@@ -4,7 +4,7 @@ A continuación se describirán brevemente las entrevistas realizadas a los clie
 
 ## 16/03/2017
 
-### Primer Entrevista con el cliente
+### Primera Entrevista con el cliente
 
 En esta primer entrevista, se definieron los principales requerimientos relacionados con los usuarios, los favores, y temas administrativos del futuro sistema de unagauchada. Quedando inconclusa la edad mínima para el ingreso al blog y las categorías disponibles de los favores.
 
@@ -13,3 +13,11 @@ En esta primer entrevista, se definieron los principales requerimientos relacion
 ### Segunda Entrevista
 
 En esta entrevista, se terminaron de definir los detalles de los requerimientos definidos en la anterior entrevista. Se comenzó a definir el diseño de la página (Logo, colores, etc) y se definió el uso de Créditos y puntos.
+
+## 30/03/2017
+
+### Tercer Entrevista
+
+En esta entrevista se definieron funcionalidades especiales referidas al manejo de las categorías.
+También se especificó el sistema de borrado y edición de gauchadas.
+Por último se comentó que datos se buscan visualizar en la página accesible por el administrador del sistema.
