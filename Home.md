@@ -1,14 +1,13 @@
 # Bienvenido a la Wiki de unagauchada
 
-En esta wiki se va a buscar mostrar toda la documentación referida al desarrollo del sistema unagauchada, propuesto por los clientes Nancy Netramonti y Ulises Sunetri.
+En esta wiki se muestra toda la documentación referida al desarrollo del sistema "unagauchada", propuesto por los clientes Nancy Netramonti y Ulises Sunetri.
 
-La wiki se va a separar en diferentes secciones, donde cada sección, va a buscar contar con una breve descripción, seguido de la documentación realizada.
+La wiki está separada en diferentes secciones, donde cada sección, cuenta con una breve descripción de la misma, seguida de la documentación realizada.
 
-El sistema, como toda su documentación, está siendo desarrollada por la organización COD-Project.
+El sistema, al igual que su documentación, está siendo desarrollado por la organización COD-Project.
 
-Toda la documentación escrita para el sistema se encuentra bajo la licencia CC BY.
+La documentación correspondiente al mismo se encuentra bajo la licencia CC BY, mientras que el sistema en cuestión, se encuentra bajo la licencia MIT.
 
-Dicho sistema se encuentra bajo la licencia MIT
 
 Copyright (c) 2017 COD Project
 
