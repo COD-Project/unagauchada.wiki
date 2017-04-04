@@ -6,6 +6,7 @@ La wiki se va a separar en diferentes secciones, donde cada sección, va a busca
 
 El sistema, como toda su documentación, está siendo desarrollada por la organización COD-Project.
 
+Toda la documentación escrita para el sistema se encuentra bajo la licencia CC BY
 Dicho sistema se encuentra bajo la licencia MIT
 
 Copyright (c) 2017 COD Project
