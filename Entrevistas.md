@@ -21,3 +21,5 @@ En esta entrevista, se terminaron de definir los detalles de los requerimientos 
 En esta entrevista se definieron funcionalidades especiales referidas al manejo de las categorías.
 También se especificó el sistema de borrado y edición de gauchadas.
 Por último se comentó que datos se buscan visualizar en la página accesible por el administrador del sistema.
+
+Con esta entrevista se dio por finalizada la primer etapa de elicitación de requerimientos con los clientes Nancy Netramonti y Ulises Sunetri.
