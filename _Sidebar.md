@@ -10,13 +10,13 @@
 
 * #### Entrevistas
 
-  * [Primera Entrevista](../files/entrevistas/primeraEntrevista.pdf "Primera Entrevista PDF")
-  * [Segunda Entrevista](../files/entrevistas/segundaEntrevista.pdf "Segunda Entrevista PDF")
-  * [Tercera Entrevista](../files/entrevistas/terceraEntrevista.pdf "Tercera Entrevista PDF")
+  * [Primera Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/primeraEntrevista.pdf "Primera Entrevista PDF")
+  * [Segunda Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/segundaEntrevista.pdf "Segunda Entrevista PDF")
+  * [Tercera Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/terceraEntrevista.pdf "Tercera Entrevista PDF")
 
-* #### Especificación de requisitos de software
+* #### Especificación de requerimientos de software
 
-  * [SRS](../files/srs/srs.pdf "SRS PDF")
+  * [SRS](https://github.com/COD-Project/unagauchada/wiki/files/especificacion-requerimientos/srs.pdf "SRS PDF")
 
 * #### Cuestionarios
-  * [Primer Cuestionario](../files/cuestionarios/primerCuestionario.pdf "Primer Cuestionario PDF")
+  * [Primer Cuestionario](https://github.com/COD-Project/unagauchada/wiki/files/cuestionarios/primerCuestionario.pdf "Primer Cuestionario PDF")
