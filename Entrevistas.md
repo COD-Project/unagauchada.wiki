@@ -16,6 +16,8 @@ En esta primer entrevista, se definieron los principales requerimientos relacion
 
 En esta entrevista, se terminaron de definir los detalles de los requerimientos definidos en la anterior entrevista. Se comenzó a definir el diseño de la página (Logo, colores, etc) y se definió el uso de Créditos y puntos.
 
+[Segunda Entrevista](../files/entrevistas/segundaEntrevista.pdf "Segunda Entrevista PDF")
+
 ## 30/03/2017
 
 ### Tercer Entrevista
