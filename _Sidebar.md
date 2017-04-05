@@ -14,9 +14,9 @@
   * [Segunda Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/segundaEntrevista.pdf "Segunda Entrevista PDF")
   * [Tercera Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/terceraEntrevista.pdf "Tercera Entrevista PDF")
 
-* #### Especificación de requerimientos de software
-
-  * [SRS](https://github.com/COD-Project/unagauchada/wiki/files/especificacion-requerimientos/srs.pdf "SRS PDF")
-
 * #### Cuestionarios
   * [Primer Cuestionario](https://github.com/COD-Project/unagauchada/wiki/files/cuestionarios/primerCuestionario.pdf "Primer Cuestionario PDF")
+
+* #### Especificación de requerimientos de software
+
+  * [SRS](https://github.com/COD-Project/unagauchada/wiki/files/especificacionDeRequerimientos/srs.pdf "SRS PDF")
