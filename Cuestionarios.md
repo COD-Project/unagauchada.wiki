@@ -4,7 +4,7 @@ En esta sección se detallan los cuestionarios realizados para el proyecto unaga
 
 ### Primer cuestionario
 
-Este cuestionario esta dirigido a los usuarios del blog [unagauchada](http://www.unagauchada.tumblr.com)
+Este cuestionario está dirigido a los usuarios del blog [unagauchada](http://www.unagauchada.tumblr.com)
 
 [Primer Cuestionario](https://github.com/COD-Project/unagauchada/wiki/files/cuestionarios/primerCuestionario.pdf "Primer Cuestionario PDF")
 
