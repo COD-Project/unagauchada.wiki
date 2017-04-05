@@ -8,6 +8,8 @@ A continuación se describirán brevemente las entrevistas realizadas a los clie
 
 En esta primer entrevista, se definieron los principales requerimientos relacionados con los usuarios, los favores, y temas administrativos del futuro sistema de unagauchada. Quedando inconclusa la edad mínima para el ingreso al blog y las categorías disponibles de los favores.
 
+[Primera Entrevista](../files/entrevistas/primeraEntrevista.pdf "Primera Entrevista PDF")
+
 ## 23/03/2017
 
 ### Segunda Entrevista
