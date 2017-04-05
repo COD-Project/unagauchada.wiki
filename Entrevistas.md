@@ -1,5 +1,3 @@
-# Sección entrevistas
-
 A continuación se describirán brevemente las entrevistas realizadas a los clientes Nancy Netramonti y Ulises Sunetri, seguido de un archivo adjunto con la entrevista completa, una breve conclusión y datos referidos a los documentos utilizados.
 
 ## 16/03/2017
