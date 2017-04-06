@@ -12,7 +12,7 @@ En esta primer entrevista, se definien los principales requerimientos relacionad
 
 ### Segunda Entrevista
 
-En esta entrevista, se termina de definir los detalles de los requerimientos definidos en la anterior entrevista. Se comenzó a definir el diseño de la página (Logo, colores, etc) y se definió el uso de Créditos y puntos.
+En esta entrevista, se termina de definir los detalles de los requerimientos definidos en la anterior entrevista. Se comenzó a definir el diseño de la página (logo, colores, etc) y se definió el uso de Créditos y puntos.
 
 [Segunda Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/segundaEntrevista.pdf "Segunda Entrevista PDF")
 
