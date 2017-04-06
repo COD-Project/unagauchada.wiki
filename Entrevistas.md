@@ -2,7 +2,7 @@ A continuación se describen brevemente las entrevistas realizadas a los cliente
 
 ## 16/03/2017
 
-### Primera Entrevista con el cliente
+### Primera Entrevista
 
 En esta primer entrevista, se definien los principales requerimientos relacionados con los usuarios, los favores, y temas administrativos del futuro sistema de unagauchada. Quedando inconclusa la edad mínima para el ingreso al blog y las categorías disponibles de los favores.
 
