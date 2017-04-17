@@ -8,6 +8,8 @@ En esta primer entrevista, se definien los principales requerimientos relacionad
 
 [Primera Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/primeraEntrevista.pdf "Primera Entrevista PDF")
 
+[Primera Entrevista Corregida](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/primeraEntrevistaCorregida.pdf "Primera Entrevista Corregida PDF")
+
 ## 23/03/2017
 
 ### Segunda Entrevista
@@ -15,6 +17,8 @@ En esta primer entrevista, se definien los principales requerimientos relacionad
 En esta entrevista, se termina de definir los detalles de los requerimientos definidos en la anterior entrevista. Se comenzó a definir el diseño de la página (logo, colores, etc) y se definió el uso de Créditos y puntos.
 
 [Segunda Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/segundaEntrevista.pdf "Segunda Entrevista PDF")
+
+[Segunda Entrevista Corregida](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/segundaEntrevistaCorregida.pdf "Segunda Entrevista Corregida PDF")
 
 ## 30/03/2017
 
@@ -27,3 +31,5 @@ Por último se comentó que datos se buscan visualizar en la página accesible p
 Con esta entrevista se da por finalizada la primer etapa de elicitación de requerimientos con los clientes Nancy Netramonti y Ulises Sunetri.
 
 [Tercera Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/terceraEntrevista.pdf "Tercera Entrevista PDF")
+
+[Tercera Entrevista Corregida](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/terceraEntrevistaCorregida.pdf "Tercera Entrevista Corregida PDF")
