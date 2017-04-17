@@ -11,8 +11,11 @@
 * #### Entrevistas
 
   * [Primera Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/primeraEntrevista.pdf "Primera Entrevista PDF")
+  * [Primera Entrevista Corregida](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/primeraEntrevistaCorregida.pdf "Primera Entrevista Corregida PDF")
   * [Segunda Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/segundaEntrevista.pdf "Segunda Entrevista PDF")
+  * [Segunda Entrevista Corregida](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/segundaEntrevistaCorregida.pdf "Segunda Entrevista Corregida PDF")
   * [Tercera Entrevista](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/terceraEntrevista.pdf "Tercera Entrevista PDF")
+  * [Tercera Entrevista Corregida](https://github.com/COD-Project/unagauchada/wiki/files/entrevistas/terceraEntrevistaCorregida.pdf "Tercera Entrevista Corregida PDF")
 
 * #### Cuestionarios
   * [Primer Cuestionario](https://github.com/COD-Project/unagauchada/wiki/files/cuestionarios/primerCuestionario.pdf "Primer Cuestionario PDF")
