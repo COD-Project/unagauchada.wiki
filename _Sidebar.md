@@ -19,6 +19,7 @@
 
 * #### Cuestionarios
   * [Primer Cuestionario](https://github.com/COD-Project/unagauchada/wiki/files/cuestionarios/primerCuestionario.pdf "Primer Cuestionario PDF")
+  * [Primer Cuestionario Corregido](https://github.com/COD-Project/unagauchada/wiki/files/cuestionarios/primerCuestionarioCorregido.pdf "Primer Cuestionario Corregido PDF")
 
 * #### Especificación de requerimientos de software
 
