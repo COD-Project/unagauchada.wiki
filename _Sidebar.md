@@ -24,3 +24,4 @@
 * #### Especificación de requerimientos de software
 
   * [SRS](https://github.com/COD-Project/unagauchada/wiki/files/especificacionDeRequerimientos/srs.pdf "SRS PDF")
+  * [SRS Corregida](https://github.com/COD-Project/unagauchada/wiki/files/especificacionDeRequerimientos/srsCorregida.pdf "SRS Corregida PDF")
