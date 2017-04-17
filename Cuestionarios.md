@@ -8,3 +8,5 @@ Este cuestionario está dirigido a los usuarios del blog [unagauchada](http://ww
 
 [Primer Cuestionario](https://github.com/COD-Project/unagauchada/wiki/files/cuestionarios/primerCuestionario.pdf "Primer Cuestionario PDF")
 
+[Primer Cuestionario Corregido](https://github.com/COD-Project/unagauchada/wiki/files/cuestionarios/primerCuestionarioCorregido.pdf "Primer Cuestionario Corregido PDF")
+
