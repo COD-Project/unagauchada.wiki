@@ -5,6 +5,7 @@
       * ##### [Entrevistas](https://github.com/COD-Project/unagauchada/wiki/entrevistas)
       * ##### [Cuestionarios](https://github.com/COD-Project/unagauchada/wiki/cuestionarios)
       * ##### [Especificación de requerimientos de software](https://github.com/COD-Project/unagauchada/wiki/srs)
+      * ##### [Especificación de requerimientos de software](https://github.com/COD-Project/unagauchada/wiki/srs)
 
 ### Archivos
 
@@ -25,3 +26,5 @@
 
   * [SRS](https://github.com/COD-Project/unagauchada/wiki/files/especificacionDeRequerimientos/srs.pdf "SRS PDF")
   * [SRS Corregida](https://github.com/COD-Project/unagauchada/wiki/files/especificacionDeRequerimientos/srsCorregida.pdf "SRS Corregida PDF")
+
+* #### Entrevistas
