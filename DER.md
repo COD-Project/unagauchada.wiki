@@ -1,4 +1,4 @@
-En esta sección se detalla el der realizado para el proyecto unagauchada.
+En esta sección se detalla el DER diseñado para el proyecto unagauchada, el mismo detalla el diagrama conceptual que tendrá la Base de Datos para el sistema.
 
 ## 26/04/2017
 
