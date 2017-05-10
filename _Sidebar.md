@@ -6,6 +6,8 @@
       * ##### [Cuestionarios](https://github.com/COD-Project/unagauchada/wiki/cuestionarios)
       * ##### [Especificación de requerimientos de software](https://github.com/COD-Project/unagauchada/wiki/srs)
       * ##### [Diagrama Entidad Relación](https://github.com/COD-Project/unagauchada/wiki/der)
+      * ##### [Plan de Gestión de Proyecto](https://github.com/COD-Project/unagauchada/wiki/pgp)
+
 
 ### Archivos
 
@@ -30,4 +32,9 @@
 * #### Diagrama Entidad Relación
 
   * [DER](https://github.com/COD-Project/unagauchada/wiki/files/diagramaEntidadRelacion/der.pdf "DER PDF")
+
+* #### Plan de Gestión de Proyecto
+
+  * [PGP](https://github.com/COD-Project/unagauchada/wiki/files/planDeGestionDeProyecto/pgp.pdf "PGP PDF")
+  * [ATR](https://github.com/COD-Project/unagauchada/wiki/files/plamDeGestionDeProyecto/atr.pdf "ATR PDF")
  
