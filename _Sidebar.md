@@ -36,5 +36,5 @@
 * #### Plan de Gestión de Proyecto
 
   * [PGP](https://github.com/COD-Project/unagauchada/wiki/files/planDeGestionDeProyecto/pgp.pdf "PGP PDF")
-  * [ATR](https://github.com/COD-Project/unagauchada/wiki/files/plamDeGestionDeProyecto/atr.pdf "ATR PDF")
+  * [ATR](https://github.com/COD-Project/unagauchada/wiki/files/planDeGestionDeProyecto/atr.pdf "ATR PDF")
  
