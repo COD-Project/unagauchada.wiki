@@ -32,6 +32,7 @@
 * #### Diagrama Entidad Relación
 
   * [DER](https://github.com/COD-Project/unagauchada/wiki/files/diagramaEntidadRelacion/der.pdf "DER PDF")
+  * [DER Corregido](https://github.com/COD-Project/unagauchada/wiki/files/diagramaEntidadRelacion/derCorregido.pdf "DER Corregido PDF")
 
 * #### Plan de Gestión de Proyecto
 
