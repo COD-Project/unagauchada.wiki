@@ -38,4 +38,5 @@
 
   * [PGP](https://github.com/COD-Project/unagauchada/wiki/files/planDeGestionDeProyecto/pgp.pdf "PGP PDF")
   * [ATR](https://github.com/COD-Project/unagauchada/wiki/files/planDeGestionDeProyecto/atr.pdf "ATR PDF")
+  * [ATR Corregida](https://github.com/COD-Project/unagauchada/wiki/files/planDeGestionDeProyecto/atrCorregida.pdf "ATR Corregida PDF")
  
