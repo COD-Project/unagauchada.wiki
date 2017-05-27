@@ -13,3 +13,5 @@ Plan de Gestión de Proyecto del blog [unagauchada](http://www.unagauchada.tumbl
 Anexo de Administración de Tratamiento de Riesgos del blog [unagauchada](http://www.unagauchada.tumblr.com)
 
 [Anexo de Administración de Tratamiento de Riesgos](https://github.com/COD-Project/unagauchada/wiki/files/planDeGestionDeProyecto/atr.pdf "ATR PDF")
+
+[Anexo de Administración de Tratamiento de Riesgos Corregido](https://github.com/COD-Project/unagauchada/wiki/files/planDeGestionDeProyecto/atrCorregida.pdf "ATR Corregida PDF")
