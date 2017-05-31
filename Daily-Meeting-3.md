@@ -30,12 +30,12 @@
 
 ### ¿Qué se hizo?
 
-
+    Se hizo la funcion que agrega gauchadas a la base de datos.
 
 ### ¿Qué problemas hubo?
 
-
+    Tuve problemas con la base de datos (debido a que la misma no estaba definida acorde al problema).
 
 ### ¿Qué vas a hacer?
 
-
+    Modificar la base de datos y redefinirla con ayuda de los demás integrantes.
