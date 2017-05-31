@@ -16,11 +16,11 @@
 
 ### ¿Qué se hizo?
 
-
+     Estuve definiendo bien el tamaño del carrusel, y terminando de pulir la visual.
 
 ### ¿Qué problemas hubo?
 
-
+    
 
 ### ¿Qué vas a hacer?
 
@@ -30,12 +30,12 @@
 
 ### ¿Qué se hizo?
 
-
+    Se definio la base del solicitar guachadas.
 
 ### ¿Qué problemas hubo?
 
-
+    Hubo problemas con respecto a las localidades.
 
 ### ¿Qué vas a hacer?
 
-
+   Terminar de hacer el solicitar gauchadas y documentar las daily meetings.
