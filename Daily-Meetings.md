@@ -1,1 +1,1 @@
-### Sección en donde se presentaran todas las Daily Meetings realizadas por COD-Project para el proyecto una gauchada.
+Sección en donde se presentaran todas las Daily Meetings realizadas por COD-Project para el proyecto una gauchada.
