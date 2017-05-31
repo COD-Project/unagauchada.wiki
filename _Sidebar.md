@@ -7,7 +7,7 @@
       * ##### [Especificación de requerimientos de software](https://github.com/COD-Project/unagauchada/wiki/srs)
       * ##### [Diagrama Entidad Relación](https://github.com/COD-Project/unagauchada/wiki/der)
       * ##### [Plan de Gestión de Proyecto](https://github.com/COD-Project/unagauchada/wiki/pgp)
-      * ##### [Daily Meetings](https://github.com/COD-Project/unagauchada/wiki/daily)
+      * ##### [Daily Meetings](https://github.com/COD-Project/unagauchada/wiki/Daily-Meetings)
 
 
 ### Archivos
