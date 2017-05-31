@@ -2,11 +2,11 @@ Sección en donde se presentaran todas las Daily Meetings realizadas por COD-Pro
 
 ### SCRUM 1 - Juan Cruz Ocampos
 
-* ##### [Daily Meeting 1](https://github.com/COD-Project/unagauchada/wiki/Daily-Meetings-1)
-* ##### [Daily Meeting 2](https://github.com/COD-Project/unagauchada/wiki/Daily-Meetings-2)
-* ##### [Daily Meeting 3](https://github.com/COD-Project/unagauchada/wiki/Daily-Meetings-3)
-* ##### [Daily Meeting 4](https://github.com/COD-Project/unagauchada/wiki/Daily-Meetings-4)
-* ##### [Daily Meeting 5](https://github.com/COD-Project/unagauchada/wiki/Daily-Meetings-5)
+* ##### [Daily Meeting 1](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-1)
+* ##### [Daily Meeting 2](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-2)
+* ##### [Daily Meeting 3](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-3)
+* ##### [Daily Meeting 4](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-4)
+* ##### [Daily Meeting 5](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-5)
 
 ### SCRUM 2 - Lucas Di Cunzolo
 
