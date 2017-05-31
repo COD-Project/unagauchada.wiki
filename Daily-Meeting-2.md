@@ -16,26 +16,26 @@
 
 ### ¿Qué se hizo?
 
-    Estuve trabajando en la funcion encargada de interactuar con el modelo en el sistema.
+    Estuve trabajando en la funcion encargada de interactuar con el modelo de gauchadas en el sistema.
 
 ### ¿Qué problemas hubo?
 
-    Problemas al interactuar con el la funcion de comentarios.
+    Problemas al interactuar con la funcion de comentarios.
 
 ### ¿Qué vas a hacer?
 
-    El modelo de comentarios, y su funcion para que pueda interactuar con gauchadas.
+    Trabajar con la función de comentarios (rehacerla y mejorarla).
 
 ## Juan Cruz Ocampos
 
 ### ¿Qué se hizo?
 
-
+    Se realizo el modelo de las gauchadas.
 
 ### ¿Qué problemas hubo?
 
-
+    No hubo problemas realizando el modelo.
 
 ### ¿Qué vas a hacer?
 
-
+    Voy a comenzar con la funcionalidad de añadir una gauchada a la base de datos.
