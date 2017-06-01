@@ -38,4 +38,4 @@
 
 ### ¿Qué vas a hacer?
 
-   Terminar de hacer el solicitar gauchadas y documentar las daily meetings.
+    Terminar de hacer el solicitar gauchadas y documentar las daily meetings.
