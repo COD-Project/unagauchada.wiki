@@ -2,15 +2,15 @@
 
 ### ¿Qué se hizo?
 
-
+   Terminé el desarrollo del registro de usuarios, añadiendole control de errores y verificación de datos.
 
 ### ¿Qué problemas hubo?
 
-
+    Estuve complicado con los tiempos, estudiando para examenes y entregas de ciertas materias de la facultad.
 
 ### ¿Qué vas a hacer?
 
-
+    Comenzar con el desarrollo del listado de gauchadas.
 
 ## Lucas Di Cunzolo
 
