@@ -2,15 +2,15 @@
 
 ### ¿Qué se hizo?
 
-
+    Empezar con el desarrollo del listado de gauchadas.
 
 ### ¿Qué problemas hubo?
 
-
+    Se presentaron problemas respecto de la disposición de los datos en la DB, por los que se deberían revisar las tablas de la misma.
 
 ### ¿Qué vas a hacer?
 
-
+    Terminar el desarrollo del listado de gauchadas y comenzar con la compra de créditos.
 
 ## Lucas Di Cunzolo
 
