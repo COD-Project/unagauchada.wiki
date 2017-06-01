@@ -2,15 +2,15 @@
 
 ### ¿Qué se hizo?
 
-
+    Termine de desarrollar el listado de gauchadas, y comencé a modelar los créditos.
 
 ### ¿Qué problemas hubo?
 
-
+    Otra vez estuve complicado con los tiempos facultativos.
 
 ### ¿Qué vas a hacer?
 
-
+    Terminar de definir y comenar el desarrollo de la compra de créditos.
 
 ## Lucas Di Cunzolo
 
