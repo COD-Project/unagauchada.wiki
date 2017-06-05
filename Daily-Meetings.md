@@ -11,4 +11,4 @@ Sección en donde se presentaran todas las Daily Meetings realizadas por COD-Pro
 
 ### SCRUM 2 - Lucas Di Cunzolo
 
-### SCRUM 3 - Ulises Cornejo Fandos
+### SCRUM 3 - Ulises J. Cornejo Fandos
