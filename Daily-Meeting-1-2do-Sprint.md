@@ -1,3 +1,7 @@
+**_Daily Meeting del dia 19/06/2017_**
+
+***
+
 ## Ulises Jeremias
 
 ### ¿Qué se hizo?
