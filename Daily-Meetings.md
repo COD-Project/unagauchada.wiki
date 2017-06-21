@@ -12,5 +12,6 @@ Sección en donde se presentaran todas las Daily Meetings realizadas por COD-Pro
 ### SCRUM 2 - Lucas Di Cunzolo
 
 * ##### [Daily Meeting 1](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-1-2do-Sprint)
+* ##### [Daily Meeting 2](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-2-2do-Sprint)
 
 ### SCRUM 3 - Ulises J. Cornejo Fandos
