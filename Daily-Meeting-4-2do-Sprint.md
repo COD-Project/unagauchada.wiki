@@ -6,15 +6,15 @@
 
 ### ¿Qué se hizo?
 
-    
+    Dada la necesidad para terminar la edición de usuarios, aporté al desarrollo de subir imágenes, finalizando el mismo. Continué con la edición de usuario y visualización de perfil.
 
 ### ¿Qué problemas hubo?
 
-    
+    Problemas en cuanto a permisos de escritura en servidor y base de datos.
 
 ### ¿Qué vas a hacer?
 
-    
+    Finalizar la edición de usuario y visualización de perfil.
 
 ## Lucas Di Cunzolo
 
