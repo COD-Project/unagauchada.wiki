@@ -20,7 +20,7 @@
 
 ### ¿Qué se hizo?
 
-    Arregle la visual de listar postulantes para que se pueda aceptar desde el listado
+    Arregle la visual de listar postulantes para que se pueda aceptar desde el listado, ademas de arreglar el error generado en la base de datos por incompatibilidad con windows.
  
 ### ¿Qué problemas hubo?
 
