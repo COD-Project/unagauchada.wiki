@@ -6,15 +6,16 @@
 
 ### ¿Qué se hizo?
 
+    Programé la visual de búsqueda y filtrado de gauchadas, finalizando así el desarrollo de ambas historias. Modifiqué funcionalidades de router, para facilitar envío de datos. Y agregué funcionalidades útiles al sistema.
 
 
 ### ¿Qué problemas hubo?
 
-
+    Base de datos y modelos.
 
 ### ¿Qué vas a hacer?
 
-
+    Finalizar edición de usuario y optimizar código.
 
 ## Lucas Di Cunzolo
 
