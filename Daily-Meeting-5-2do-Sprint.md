@@ -35,12 +35,12 @@
 
 ### ¿Qué se hizo?
 
-    
+    Desarrolle un poco mas el modulo de eliminación y comencé con lo que sería la calificación de gauchadas
 
 ### ¿Qué problemas hubo?
 
-    
+    Tuvimos que definir lo que serian las "no-notificaciones" 
 
 ### ¿Qué vas a hacer?
 
-    
+    Seguir con lo que estoy implementando y solucionar la subida de imágenes.
