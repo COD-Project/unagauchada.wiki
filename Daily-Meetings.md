@@ -17,7 +17,9 @@ Sección en donde se presentaran todas las Daily Meetings realizadas por COD-Pro
 * ##### [Daily Meeting 4](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-4-2do-Sprint)
 * ##### [Daily Meeting 5](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-5-2do-Sprint)
 * ##### [Daily Meeting 6](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-6-2do-Sprint)
+* ##### [Daily Meeting 7](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-7-2do-Sprint)
 
 ### SCRUM 3 - Ulises J. Cornejo Fandos
 * ##### [Daily Meeting 1](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-1-3er-Sprint)
 * ##### [Daily Meeting 2](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-2-3er-Sprint)
+* ##### [Daily Meeting 3](https://github.com/COD-Project/unagauchada/wiki/Daily-Meeting-3-3er-Sprint)
