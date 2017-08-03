@@ -35,10 +35,13 @@
 
 ### ¿Qué se hizo?
 
+    Continué con el desarrollo de los módulos de categorías.
 
 
 ### ¿Qué problemas hubo?
 
-
+    Problemas con el javascript.
 
 ### ¿Qué vas a hacer?
+
+    Definir sistema de reputaciones.
